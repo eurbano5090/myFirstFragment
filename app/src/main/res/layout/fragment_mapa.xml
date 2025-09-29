@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_constraintTop_toBottomOf="@id/topAppBar"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".MapaFragment">
+
+
+    <TextView
+        android:id="@+id/txtBienvenida"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/Bienvenido"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="@dimen/margin_extra_large"
+        android:textColor="@color/black"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_gravity="start" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardMapa"
+        android:layout_width="wrap_content"
+        android:layout_height="300dp"
+        android:layout_margin="50dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Icono de ubicación encima del mapa -->
+
+
+        <ImageView
+            android:id="@+id/mapImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/mapa_de_barrios"
+            android:scaleType="centerCrop"
+            android:src="@drawable/mapa_demo" />
+
+        <ImageView
+            android:id="@+id/pinLocation"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_location_pin"
+            android:contentDescription="@string/punto_de_ubicacion"
+            android:background="@drawable/circle_background"
+            android:padding="5dp" />
+    </com.google.android.material.card.MaterialCardView>
+
+
+
+</FrameLayout>

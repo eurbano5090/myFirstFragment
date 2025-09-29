@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Definimos el degradado -->
+    <gradient
+        android:angle="270"
+        android:centerColor="#B0B3C7"
+        android:endColor="#8E8BA4"
+        android:startColor="#D5DADF"
+        android:type="linear" />
+
+</shape>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Botón del perfil del usuario -->
+    <item
+        android:id="@+id/action_profile"
+        android:title="@string/perfil"
+        app:showAsAction="always"
+        app:actionLayout="@layout/profile_icon_layout"
+        app:iconTint="@color/white" />
+
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@drawable/ic_setting"
+        android:title="@string/configuracion"
+        app:showAsAction="ifRoom"
+        app:iconTint="@color/white" />
+</menu>

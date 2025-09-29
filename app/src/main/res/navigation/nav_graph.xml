@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/inicioFragment">
+
+    <fragment
+        android:id="@+id/inicioFragment"
+        android:name="com.example.miprimerfragment.InicioFragment"
+        android:label="@string/inicio" />
+    <fragment
+        android:id="@+id/casosFragment"
+        android:name="com.example.miprimerfragment.CasosFragment"
+        android:label="@string/casos" />
+
+    <fragment
+        android:id="@+id/galeriaFragment"
+        android:name="com.example.miprimerfragment.GaleriaFragment"
+        android:label="@string/galeria"
+        tools:layout="@layout/fragment_galeria" />
+
+    <fragment
+        android:id="@+id/camaraFragment"
+        android:name="com.example.miprimerfragment.CamaraFragment"
+        android:label="@string/camara" />
+
+    <fragment
+        android:id="@+id/configuracionFragment"
+        android:name="com.example.miprimerfragment.ConfiguracionFragment"
+        android:label="@string/configuracion" />
+
+    <fragment
+        android:id="@+id/favoritosFragment"
+        android:name="com.example.miprimerfragment.FavoritosFragment"
+        android:label="@string/favoritos" />
+
+    <fragment
+        android:id="@+id/mapaFragment"
+        android:name="com.example.miprimerfragment.MapaFragment"
+        android:label="@string/mapa"
+        tools:layout="@layout/fragment_mapa" />
+
+
+</navigation>
